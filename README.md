@@ -11,9 +11,9 @@ bootstrap standard errors, and Monte Carlo simulations.
 
 ## Data
 The voucher dataset from the WooldridgeDatasets package, a condensed
-version of the data in Rouse (1998), "Private School Vouchers and Student
+version of the data in Rouse (1998), ["Private School Vouchers and Student
 Achievement: An Evaluation of the Milwaukee Parental Choice Program,"
-*Quarterly Journal of Economics*, 113(2), 553-602.
+*Quarterly Journal of Economics*, 113(2), 553-602.](https://eml.berkeley.edu/~saez/course131/rouse98.pdf)
 
 ## Results 
 - **Simulation:** difference-in-means overstates the effect on compliers by 11.4
